@@ -1,18 +1,39 @@
-# Skills 功能导航
+# Skills · 个人工具库
 
-按要完成的任务选择分类。当前收录 6 个本机技能的说明，技能文件均待导入，暂不能从本仓库安装。
+6 个技能 · 4 个功能分类 · 1 份 **仅限 Codex** 的全局配置
 
-| 功能分类 | 技能 | 适用场景 |
+## 一键安装到 Codex
+
+1. 安装 Python 3.10 或更高版本。在 GitHub 点击 **Code → Download ZIP**，完整解压到较短的本地路径。
+2. Windows 双击根目录的 **install.cmd**。macOS / Linux 在解压目录执行 `python3 -I install.py`。只装技能可运行 `python -I install.py --skills-only`。
+3. 看到 Verified 或 Already up to date 后，新建 Codex 会话。PPT 模板文件较多，首次解压可能需要几分钟。
+
+默认安装到当前用户的 `~/.codex/skills/` 和 `~/.codex/AGENTS.md`，设置了 CODEX_HOME 时以该目录为准。不需要管理员权限。安装过程离线运行，不修改 Gemini、模型、Hook 或系统设置。
+
+## 按功能查找
+
+| 分类 | 技能 | 用途 |
 | --- | --- | --- |
-| [图片提示词](skills/image-prompts/) | `image-prompt-designer` | 根据角色性格和场景构思中文生图提示词 |
-| [图片提示词](skills/image-prompts/) | `krea2-image-prompt-generator` | 为 Krea 2 等模型编写、迭代和归档结构化提示词 |
-| [图像生成与工作流](skills/image-workflows/) | `comfyui` | 检查本地 ComfyUI 服务、查找模型、管理和运行工作流 |
-| [品牌与界面设计](skills/design/) | `brand-guidelines` | 将 Anthropic 品牌配色和字体应用到设计稿或文档 |
-| [品牌与界面设计](skills/design/) | `frontend-design` | 设计或优化网页和应用界面的布局、字体和视觉风格 |
-| [演示文稿](skills/presentations/) | `ppt-master` | 生成可编辑 PPTX、复刻页面、套用模板和优化演示文稿 |
+| [图片提示词](skills/image-prompts/) | [image-prompt-designer](skills/image-prompts/image-prompt-designer/SKILL.md) | 从角色和场景生成中文概念稿，对接模型模板 |
+| 图片提示词 | [krea2-image-prompt-generator](skills/image-prompts/krea2-image-prompt-generator/SKILL.md) | Krea 2 结构化提示词与本地图册 |
+| [图像工作流](skills/image-workflows/) | [comfyui](skills/image-workflows/comfyui/SKILL.md) | 查询模型、运行本地工作流和放大图像 |
+| [品牌与界面](skills/design/) | [brand-guidelines](skills/design/brand-guidelines/SKILL.md) | 应用 Anthropic 品牌配色和字体 |
+| 品牌与界面 | [frontend-design](skills/design/frontend-design/SKILL.md) | 设计网页和应用界面 |
+| [演示文稿](skills/presentations/) | [ppt-master](skills/presentations/ppt-master/) | 生成和编辑 PPTX、复刻页面、应用模板 |
 
-## 目录约定
+## 仅限 Codex · [默认工作方式](codex/AGENTS.md)
 
-每个技能保留原名和完整的内部目录结构，入口为 `skills/<分类>/<技能名>/SKILL.md`。跨类别技能只保存一份，其他分类可通过链接引用。
+全局指令让 Codex 自主选择方案、持续执行、纠错并验证结果。保留本机审批规则，按需调用 Antigravity。其他电脑没有该工具时由 Codex 完成可独立处理的工作。此配置不会打开客户端的 ∞ 开关。已有 AGENTS.override.md 或项目指令可能影响实际行为。
 
-全局协作指令与可安装技能分开管理。导入前检查许可、依赖和机器专属配置，排除密钥、个人素材、缓存与运行记录。
+## 更新与恢复
+
+重新下载最新版或在干净的仓库中执行 `git pull --ff-only`，再运行安装器。文件相同则跳过。有差异时会列出变更，输入 y 后整项备份并替换，不自动合并本地修改。需要保留自定义规则时先比较内容。仅处理上表技能和所选全局指令。
+
+备份位于 Codex 主目录下的 `skills-sync-backups/<编号>`。在包根目录执行 `python -I install.py --restore 编号` 可还原该次更新前的状态，编号使用安装时显示的 Backup ID。恢复时当前版本也会备份。请将个人收藏另存到技能目录外。
+
+## 依赖与来源
+
+- 安装器只部署文件。ComfyUI 需自行安装服务、节点和模型。COMFYUI_ROOT 默认为用户目录下的 ComfyUI，COMFYUI_URL 默认为 http://127.0.0.1:8188 。工作流中的个人提示词已清空，请填写自己的内容。
+- KREA_GALLERY 可指定图册目录，默认使用用户目录下的 Pictures/Krea。预设和收藏仅保留空模板。MOSS 模板需另行配置。
+- PPT Master 7.0.0 来自 [Hugo He 的固定版本](https://github.com/hugohe3/ppt-master/tree/956771fd2206b4ee111d7d2adac6555627f965d8/skills/ppt-master)，以 ZIP 保存，安装时自动解压。使用前按其中的 requirements.txt 和 SKILL.md 配置依赖。
+- 两项设计技能源自 Anthropic，许可证随各技能提供。发行文件使用 manifest.json 中的 SHA-256 校验，修改源码后需同步更新清单。

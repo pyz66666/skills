@@ -1,0 +1,261 @@
+{
+  "7": {
+    "inputs": {
+      "value": ""
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "提示词（正/负共用同一输入）",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "60": {
+    "inputs": {
+      "rgthree_comparer": {
+        "images": [
+          {
+            "name": "A",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_ipopf_00001_.png&type=temp&subfolder=&rand=0.3691910615162798"
+          },
+          {
+            "name": "B",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_ipopf_00002_.png&type=temp&subfolder=&rand=0.29394823862678476"
+          }
+        ]
+      },
+      "image_a": [
+        "70",
+        0
+      ],
+      "image_b": [
+        "65",
+        0
+      ]
+    },
+    "class_type": "Image Comparer (rgthree)",
+    "_meta": {
+      "title": "Image Comparer (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "aux_id": "rgthree/rgthree-comfy",
+      "ver": "2c5342a8cb0eaecaabf61435a5f37dd594c510ba"
+    }
+  },
+  "61": {
+    "inputs": {
+      "seed": 666,
+      "steps": 1,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "71",
+        0
+      ],
+      "positive": [
+        "64",
+        0
+      ],
+      "negative": [
+        "64",
+        1
+      ],
+      "latent_image": [
+        "62",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "K采样器",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "62": {
+    "inputs": {
+      "tile_size": 512,
+      "overlap": 128,
+      "temporal_size": 4096,
+      "temporal_overlap": 8,
+      "pixels": [
+        "67",
+        0
+      ],
+      "vae": [
+        "69",
+        0
+      ]
+    },
+    "class_type": "VAEEncodeTiled",
+    "_meta": {
+      "title": "VAE编码（分块）",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "63": {
+    "inputs": {
+      "filename_prefix": "Upscale/Krea2-SeedVR_20261208234713",
+      "images": [
+        "60",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "保存图像",
+      "cnr_id": "comfy-core",
+      "ver": "0.41.0"
+    }
+  },
+  "64": {
+    "inputs": {
+      "model": [
+        "71",
+        0
+      ],
+      "vae_conditioning": [
+        "62",
+        0
+      ]
+    },
+    "class_type": "SeedVR2Conditioning",
+    "_meta": {
+      "title": "应用 SeedVR2 条件",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "65": {
+    "inputs": {
+      "image": "20261208234225_00001_.png [output]",
+      "refresh": "refresh"
+    },
+    "class_type": "LoadImageOutput",
+    "_meta": {
+      "title": "加载图像（来自输出）",
+      "cnr_id": "comfy-core",
+      "ver": "0.36.0"
+    },
+    "is_changed": [
+      "87ba3d9754a599faa2a19ba422fb641e91a2ff24705626de8bf97662103e3ea1"
+    ]
+  },
+  "66": {
+    "inputs": {
+      "tile_size": 512,
+      "overlap": 128,
+      "temporal_size": 4096,
+      "temporal_overlap": 8,
+      "samples": [
+        "61",
+        0
+      ],
+      "vae": [
+        "69",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTiled",
+    "_meta": {
+      "title": "VAE解码（分块）",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "67": {
+    "inputs": {
+      "resized_images": [
+        "68",
+        0
+      ]
+    },
+    "class_type": "SeedVR2Preprocess",
+    "_meta": {
+      "title": "预处理 SeedVR2 输入",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "68": {
+    "inputs": {
+      "resize_type": "scale by multiplier",
+      "resize_type.multiplier": 2.0,
+      "scale_method": "lanczos",
+      "input": [
+        "65",
+        0
+      ]
+    },
+    "class_type": "ResizeImageMaskNode",
+    "_meta": {
+      "title": "调整图像/掩码大小",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "69": {
+    "inputs": {
+      "vae_name": "seedvr2_ema_vae_fp16.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "加载VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "70": {
+    "inputs": {
+      "color_correction_method": "none",
+      "images": [
+        "66",
+        0
+      ],
+      "original_resized_images": [
+        "68",
+        0
+      ]
+    },
+    "class_type": "SeedVR2PostProcessing",
+    "_meta": {
+      "title": "后处理 SeedVR2 输出",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "71": {
+    "inputs": {
+      "unet_name": "seedvr2_7b_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "UNet加载器",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "92": {
+    "inputs": {
+      "value": ""
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "deepseek-海中，少女"
+    }
+  },
+  "109": {
+    "inputs": {
+      "text": ""
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "正向"
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "2": {
+    "inputs": {
+      "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+      "type": "krea2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "文本编码器 · qwen3vl 4B",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "3": {
+    "inputs": {
+      "vae_name": "qwen_image_vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "VAE · qwen image",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "4": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": true,
+        "lora": "Krea2-功能\\krea2-masterpieces-v51.safetensors",
+        "strength": 0.3
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "Krea2-功能\\Krea_2_zidiusArt_Melancholy_v2.safetensors",
+        "strength": 0.5
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "Krea2-功能\\NIJISIS_krea2_V_2.safetensors",
+        "strength": 0.75
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "Krea2-功能\\realcumk4.safetensors",
+        "strength": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "Krea2-功能\\KNPV3_1.safetensors",
+        "strength": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "Krea2-功能\\Tifa-L-800_000003200.safetensors",
+        "strength": 1
+      },
+      "lora_7": {
+        "on": false,
+        "lora": "Krea2-功能\\TeeKaysTittyTime_AQueensTits_V1-3_Kr2.safetensors",
+        "strength": 1
+      },
+      "lora_8": {
+        "on": false,
+        "lora": "Krea 2\\画风\\LP-Light-krea2-v1.safetensors",
+        "strength": 0.45
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "Krea 2\\画风\\krea2_auroraNostalgia(极光旧梦)-AURORAL-1.1.safetensors",
+        "strength": 0.8
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "Krea 2\\工具\\detail_slider_krea2_loraholic.safetensors",
+        "strength": 0.35
+      },
+      "lora_11": {
+        "on": true,
+        "lora": "Krea 2\\画风\\z3zz4-k2-4_c1-st5000.safetensors",
+        "strength": 0.5
+      },
+      "lora_12": {
+        "on": true,
+        "lora": "Krea 2\\画风\\m87_lora_v1.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "113",
+        0
+      ],
+      "clip": [
+        "113",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "LoRA 管理 · 画风",
+      "cnr_id": "rgthree-comfy",
+      "ver": "1.0.0"
+    }
+  },
+  "7": {
+    "inputs": {
+      "value": ""
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "提示词（正/负共用同一输入）",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "15": {
+    "inputs": {
+      "unet_name": "krea2_turbo_fp8_scaled.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "底模 · Krea 2 Turbo 官方",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "76": {
+    "inputs": {
+      "image": "20261209213005_00001_.png [output]",
+      "refresh": "refresh"
+    },
+    "class_type": "LoadImageOutput",
+    "_meta": {
+      "title": "加载图像（来自输出）"
+    },
+    "is_changed": [
+      "7b776be87c14a1ddceabbe1dbf2740efe85dfd883a594ce3f888504a997c43e4"
+    ]
+  },
+  "77": {
+    "inputs": {
+      "upscale_method": "bicubic",
+      "scale_by": 1.4,
+      "samples": [
+        "78",
+        0
+      ]
+    },
+    "class_type": "LatentUpscaleBy",
+    "_meta": {
+      "title": "⑥放大 1.4x",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "78": {
+    "inputs": {
+      "pixels": [
+        "76",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE编码"
+    }
+  },
+  "80": {
+    "inputs": {
+      "samples": [
+        "83",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "对比·一采原图解码",
+      "cnr_id": "comfy-core",
+      "ver": "0.42.0"
+    }
+  },
+  "83": {
+    "inputs": {
+      "add_noise": "enable",
+      "noise_seed": 1028270566683099,
+      "steps": 12,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "sgm_uniform",
+      "start_at_step": 7,
+      "end_at_step": 10000,
+      "return_with_leftover_noise": "disable",
+      "model": [
+        "4",
+        0
+      ],
+      "positive": [
+        "86",
+        0
+      ],
+      "negative": [
+        "87",
+        0
+      ],
+      "latent_image": [
+        "77",
+        0
+      ]
+    },
+    "class_type": "KSamplerAdvanced",
+    "_meta": {
+      "title": "⑥采样② · 放大二采 10步（从7续）",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "84": {
+    "inputs": {
+      "rgthree_comparer": {
+        "images": [
+          {
+            "name": "A",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_fmsvq_00001_.png&type=temp&subfolder=&rand=0.34315729676023343"
+          },
+          {
+            "name": "B",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_fmsvq_00002_.png&type=temp&subfolder=&rand=0.29982450894872126"
+          }
+        ]
+      },
+      "image_a": [
+        "80",
+        0
+      ],
+      "image_b": [
+        "76",
+        0
+      ]
+    },
+    "class_type": "Image Comparer (rgthree)",
+    "_meta": {
+      "title": "★图像对比 A=二采 B=一采",
+      "cnr_id": "rgthree-comfy",
+      "aux_id": "rgthree/rgthree-comfy",
+      "ver": "d7297b42f0fa78bec1c0411478f887423c249502"
+    }
+  },
+  "86": {
+    "inputs": {
+      "text": [
+        "7",
+        0
+      ],
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "正向条件",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "87": {
+    "inputs": {
+      "text": [
+        "7",
+        0
+      ],
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "负面条件",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "91": {
+    "inputs": {
+      "filename_prefix": "ComfyUI",
+      "images": [
+        "80",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "保存图像"
+    }
+  },
+  "92": {
+    "inputs": {
+      "value": ""
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "deepseek-海中，少女"
+    }
+  },
+  "109": {
+    "inputs": {
+      "text": ""
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "正向"
+    }
+  },
+  "113": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "Krea 2\\角色\\鸣潮\\达妮娅.safetensors",
+        "strength": 0.7
+      },
+      "lora_2": {
+        "on": true,
+        "lora": "Krea 2\\角色\\鸣潮\\守岸人.safetensors",
+        "strength": 0.4
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "116",
+        0
+      ],
+      "clip": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "116": {
+    "inputs": {
+      "any_01": [
+        "15",
+        0
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch model"
+    }
+  }
+}
