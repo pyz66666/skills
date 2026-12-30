@@ -1,0 +1,4 @@
+interface:
+  display_name: "多智能体协作"
+  short_description: "评估复杂任务的并行收益，协调文件写锁、任务分工和独立验收"
+  default_prompt: "使用 $multi-agent 评估任务依赖并提出分工与隔离方案，确认后执行。"

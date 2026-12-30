@@ -1,0 +1,4 @@
+interface:
+  display_name: "规范驱动开发（SDD）"
+  short_description: "新建项目时主动澄清项目级规格，按范围拆解任务并逐条验证交付结果"
+  default_prompt: "使用 $spec-driven-development 先逐题澄清项目级规格，再拆解可验收的任务。"

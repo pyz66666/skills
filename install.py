@@ -58,7 +58,7 @@ def prepare(stage,paths):
                     out.parent.mkdir(exist_ok=True,parents=True)
                     shutil.copyfile(f,out)
         if not (dest/"SKILL.md").is_file(): raise ValueError(d.name)
-    if len(NAMES)!=7: raise ValueError("Incomplete distribution")
+    if len(NAMES)!=10: raise ValueError("Incomplete distribution")
     shutil.copyfile(ROOT/"codex/AGENTS.md",stage/"AGENTS.md")
 
 def main():

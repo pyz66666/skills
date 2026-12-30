@@ -1,6 +1,6 @@
 # Skills · 个人工具库
 
-6 个技能 · 4 个功能分类 · 1 份 **仅限 Codex** 的全局配置
+9 个技能 · 5 个功能分类 · 1 份 **仅限 Codex** 的全局配置
 
 ## 一键安装到 Codex
 
@@ -20,6 +20,9 @@
 | [品牌与界面](skills/design/) | [brand-guidelines](skills/design/brand-guidelines/SKILL.md) | 应用 Anthropic 品牌配色和字体 |
 | 品牌与界面 | [frontend-design](skills/design/frontend-design/SKILL.md) | 设计网页和应用界面 |
 | [演示文稿](skills/presentations/) | [ppt-master](skills/presentations/ppt-master/) | 生成和编辑 PPTX、复刻页面、应用模板 |
+| [开发与工程](skills/dev/) | [context-engineering](skills/dev/context-engineering/SKILL.md) | 分层维护项目上下文，按需定位代码 |
+| 开发与工程 | [spec-driven-development](skills/dev/spec-driven-development/SKILL.md) | 制定项目规格、拆解任务并逐项验收 |
+| 开发与工程 | [multi-agent](skills/dev/multi-agent/SKILL.md) | 协调多智能体分工、文件写锁和集成验证 |
 
 ## 仅限 Codex · [默认工作方式](codex/AGENTS.md)
 
