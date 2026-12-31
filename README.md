@@ -1,6 +1,6 @@
 # Skills · 个人工具库
 
-9 个技能 · 5 个功能分类 · 1 份 **仅限 Codex** 的全局配置
+10 个技能 · 6 个功能分类 · 1 份 **仅限 Codex** 的全局配置
 
 ## 一键安装到 Codex
 
@@ -23,6 +23,7 @@
 | [开发与工程](skills/dev/) | [context-engineering](skills/dev/context-engineering/SKILL.md) | 分层维护项目上下文，按需定位代码 |
 | 开发与工程 | [spec-driven-development](skills/dev/spec-driven-development/SKILL.md) | 制定项目规格、拆解任务并逐项验收 |
 | 开发与工程 | [multi-agent](skills/dev/multi-agent/SKILL.md) | 协调多智能体分工、文件写锁和集成验证 |
+| [学习与总结](skills/learning/) | [video-summary](skills/learning/video-summary/SKILL.md) | 跨平台视频抓取与总结（学习/英语/知识/观点四类），输出单文件 HTML |
 
 ## 仅限 Codex · [默认工作方式](codex/AGENTS.md)
 

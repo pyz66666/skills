@@ -42,5 +42,9 @@
   "skills/dev/spec-driven-development/agents/openai.yaml": "6e9404350da9a03b04bf270d2311c4d9ceb6ce388dc674da8ba832dbad407087",
   "skills/dev/spec-driven-development/references/device-refresh.md": "47b8b57f7d26ede1c5e30dce7a8424127b7478cb0ba567e3b1b8111c39928886",
   "skills/dev/spec-driven-development/references/project-spec.md": "c7d66f9d2ba468cfb01ef938498f709e481f1af4eb49a3ff455313454b261ff3",
-  "skills/dev/spec-driven-development/references/task-workflow.md": "1500e41d53c6eda76b208b618e4168f4eea5f4cc3e98c77e9defa61086b0da7e"
+  "skills/dev/spec-driven-development/references/task-workflow.md": "1500e41d53c6eda76b208b618e4168f4eea5f4cc3e98c77e9defa61086b0da7e",
+  "skills/learning/video-summary/SKILL.md": "78c766b531426b50023cfb571bf2f85b66ec185649f7dd2af8910580c8602ae3",
+  "skills/learning/video-summary/scripts/fetch_media.py": "786e3a2afd8f9df7a7f971e26d555e94b2d5f744227852a9fd1e60280764015e",
+  "skills/learning/video-summary/scripts/adapters/__init__.py": "5185aea8f1cbf81ba88981359e18ac6f9c92e475d3d8f081d0d979e018ff8a97",
+  "skills/learning/video-summary/scripts/adapters/bilibili.py": "2f263ccdb8baa2a1e2dbc81ba82ba022e199debe65eecc0a71d7b924be78f610"
 }
